@@ -1,0 +1,550 @@
+
+============================================================
+BLOCK #1
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080999412000000000000\n3027291145PEOB04/15/2026000733352018\nABDIRAHMAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ABDIRAHMAN AHMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2342 2603240809994\nPatientAcct: 540022205\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENT'
+
+============================================================
+BLOCK #2
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080999412000000000000\n3027291145PEOB04/15/2026000733352018\nABDIRAHMAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ABDIRAHMAN AHMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2342 2603240809994\nPatientAcct: 540022205\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENT'
+
+============================================================
+BLOCK #3
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080999412000000000000\n3027291145PEOB04/15/2026000733352018\nABDIRAHMAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ABDIRAHMAN AHMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2342 2603240809994\nPatientAcct: 540022205\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENT'
+
+============================================================
+BLOCK #4
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080999412000000000000\n3027291145PEOB04/15/2026000733352018\nABDIRAHMAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ABDIRAHMAN AHMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2342 2603240809994\nPatientAcct: 540022205\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENT'
+
+============================================================
+BLOCK #5
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080999412000000000000\n3027291145PEOB04/15/2026000733352018\nABDIRAHMAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ABDIRAHMAN AHMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2342 2603240809994\nPatientAcct: 540022205\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENT'
+
+============================================================
+BLOCK #6
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080759512000000000000\n3027303021PEOB04/15/2026000733355678\nAMIR ABDIRIZ SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AMIR ABDIRIZ MOHAMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4594 2603240807595\nPatientAcct: 557283533\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #7
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080759512000000000000\n3027303021PEOB04/15/2026000733355678\nAMIR ABDIRIZ SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AMIR ABDIRIZ MOHAMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4594 2603240807595\nPatientAcct: 557283533\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #8
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080759512000000000000\n3027303021PEOB04/15/2026000733355678\nAMIR ABDIRIZ SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AMIR ABDIRIZ MOHAMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4594 2603240807595\nPatientAcct: 557283533\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #9
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080759512000000000000\n3027303021PEOB04/15/2026000733355678\nAMIR ABDIRIZ SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AMIR ABDIRIZ MOHAMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4594 2603240807595\nPatientAcct: 557283533\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #10
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080759512000000000000\n3027303021PEOB04/15/2026000733355678\nAMIR ABDIRIZ SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AMIR ABDIRIZ MOHAMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4594 2603240807595\nPatientAcct: 557283533\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #11
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080788812000000000000\n3027292754PEOB04/15/2026000733352478\nMOHAMED SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMED ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0133 2603240807888\nPatientAcct: 545612284\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #12
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080788812000000000000\n3027292754PEOB04/15/2026000733352478\nMOHAMED SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMED ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0133 2603240807888\nPatientAcct: 545612284\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #13
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080788812000000000000\n3027292754PEOB04/15/2026000733352478\nMOHAMED SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMED ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0133 2603240807888\nPatientAcct: 545612284\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #14
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080788812000000000000\n3027292754PEOB04/15/2026000733352478\nMOHAMED SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMED ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0133 2603240807888\nPatientAcct: 545612284\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #15
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080788812000000000000\n3027292754PEOB04/15/2026000733352478\nMOHAMED SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMED ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0133 2603240807888\nPatientAcct: 545612284\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #16
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080065712000000000000\n3027295512PEOB04/15/2026000733353307\nFARHIYA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: FARHIYA AHMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3261 2603240800657\nPatientAcct: 565672443\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLI'
+
+============================================================
+BLOCK #17
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080065712000000000000\n3027295512PEOB04/15/2026000733353307\nFARHIYA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: FARHIYA AHMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3261 2603240800657\nPatientAcct: 565672443\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLI'
+
+============================================================
+BLOCK #18
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080065712000000000000\n3027295512PEOB04/15/2026000733353307\nFARHIYA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: FARHIYA AHMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3261 2603240800657\nPatientAcct: 565672443\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLI'
+
+============================================================
+BLOCK #19
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080065712000000000000\n3027295512PEOB04/15/2026000733353307\nFARHIYA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: FARHIYA AHMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3261 2603240800657\nPatientAcct: 565672443\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLI'
+
+============================================================
+BLOCK #20
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415460893312000000000000\n3027253260PEOB04/15/2026000733340120\nBROOKLYNN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: BROOKLYNN YANG 04/15/2026\n04/15/2026\nSubscriberID: xxxxx4905 2604154608933\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandp'
+
+============================================================
+BLOCK #21
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080931112000000000000\n3027290446PEOB04/15/2026000733351812\nCHRIS SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: CHRIS ATAK 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2780 2603240809311\nPatientAcct: 538025181\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT '
+
+============================================================
+BLOCK #22
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080931112000000000000\n3027290446PEOB04/15/2026000733351812\nCHRIS SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: CHRIS ATAK 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2780 2603240809311\nPatientAcct: 538025181\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT '
+
+============================================================
+BLOCK #23
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080931112000000000000\n3027290446PEOB04/15/2026000733351812\nCHRIS SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: CHRIS ATAK 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2780 2603240809311\nPatientAcct: 538025181\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT '
+
+============================================================
+BLOCK #24
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080931112000000000000\n3027290446PEOB04/15/2026000733351812\nCHRIS SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: CHRIS ATAK 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2780 2603240809311\nPatientAcct: 538025181\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT '
+
+============================================================
+BLOCK #25
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080931112000000000000\n3027290446PEOB04/15/2026000733351812\nCHRIS SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: CHRIS ATAK 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2780 2603240809311\nPatientAcct: 538025181\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT '
+
+============================================================
+BLOCK #26
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263907412000000000000\n3020309896PEOB04/15/2026000731354681\nMACILYNN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MACILYNN WHITING 04/15/2026\n03/30/2026\nSubscriberID: xxxxx1293 2603312639074\nPatientAcct: 683180942\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\np'
+
+============================================================
+BLOCK #27
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000250610008280712000000000000\n3027260448PEOB04/15/2026000733342323\nJULIANNE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: JULIANNE TRINIDAD REYES 04/15/2026\n06/10/2025\nSubscriberID: xxxxx0304 2506100082807\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,filecla'
+
+============================================================
+BLOCK #28
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000250610008280712000000000000\n3027260448PEOB04/15/2026000733342323\nJULIANNE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: JULIANNE TRINIDAD REYES 04/15/2026\n06/10/2025\nSubscriberID: xxxxx0304 2506100082807\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,filecla'
+
+============================================================
+BLOCK #29
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000250610008280712000000000000\n3027260448PEOB04/15/2026000733342323\nJULIANNE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: JULIANNE TRINIDAD REYES 04/15/2026\n06/10/2025\nSubscriberID: xxxxx0304 2506100082807\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,filecla'
+
+============================================================
+BLOCK #30
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415250227712000000000000\n3026896989PEOB04/15/2026000733232699\nPETER SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: PETER BARRON 04/15/2026\n04/14/2026\nSubscriberID: xxxxx5101 2604152502277\nPatientAcct: 687299134\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovider'
+
+============================================================
+BLOCK #31
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415250227712000000000000\n3026896989PEOB04/15/2026000733232699\nPETER SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: PETER BARRON 04/15/2026\n04/14/2026\nSubscriberID: xxxxx5101 2604152502277\nPatientAcct: 687299134\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovider'
+
+============================================================
+BLOCK #32
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080904012000000000000\n3027291716PEOB04/15/2026000733352182\nSAKARIYA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: SAKARIYA OSMAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3913 2603240809040\nPatientAcct: 542335170\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nC'
+
+============================================================
+BLOCK #33
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080904012000000000000\n3027291716PEOB04/15/2026000733352182\nSAKARIYA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: SAKARIYA OSMAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3913 2603240809040\nPatientAcct: 542335170\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nC'
+
+============================================================
+BLOCK #34
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080904012000000000000\n3027291716PEOB04/15/2026000733352182\nSAKARIYA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: SAKARIYA OSMAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3913 2603240809040\nPatientAcct: 542335170\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nC'
+
+============================================================
+BLOCK #35
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080904012000000000000\n3027291716PEOB04/15/2026000733352182\nSAKARIYA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: SAKARIYA OSMAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3913 2603240809040\nPatientAcct: 542335170\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nC'
+
+============================================================
+BLOCK #36
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080904012000000000000\n3027291716PEOB04/15/2026000733352182\nSAKARIYA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: SAKARIYA OSMAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3913 2603240809040\nPatientAcct: 542335170\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nC'
+
+============================================================
+BLOCK #37
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080703612000000000000\n3027300363PEOB04/15/2026000733354785\nMANAI SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MANAI HATLEY 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5180 2603240807036\nPatientAcct: 560320484\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #38
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080703612000000000000\n3027300363PEOB04/15/2026000733354785\nMANAI SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MANAI HATLEY 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5180 2603240807036\nPatientAcct: 560320484\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #39
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080703612000000000000\n3027300363PEOB04/15/2026000733354785\nMANAI SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MANAI HATLEY 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5180 2603240807036\nPatientAcct: 560320484\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #40
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080703612000000000000\n3027300363PEOB04/15/2026000733354785\nMANAI SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MANAI HATLEY 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5180 2603240807036\nPatientAcct: 560320484\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #41
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080703612000000000000\n3027300363PEOB04/15/2026000733354785\nMANAI SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MANAI HATLEY 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5180 2603240807036\nPatientAcct: 560320484\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #42
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080741912000000000000\n3027300961PEOB04/15/2026000733354969\nNIZAM SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NIZAM ENDALE 04/15/2026\n03/24/2026\nSubscriberID: xxxxx6826 2603240807419\nPatientAcct: 558175576\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #43
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080741912000000000000\n3027300961PEOB04/15/2026000733354969\nNIZAM SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NIZAM ENDALE 04/15/2026\n03/24/2026\nSubscriberID: xxxxx6826 2603240807419\nPatientAcct: 558175576\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #44
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080741912000000000000\n3027300961PEOB04/15/2026000733354969\nNIZAM SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NIZAM ENDALE 04/15/2026\n03/24/2026\nSubscriberID: xxxxx6826 2603240807419\nPatientAcct: 558175576\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #45
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080741912000000000000\n3027300961PEOB04/15/2026000733354969\nNIZAM SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NIZAM ENDALE 04/15/2026\n03/24/2026\nSubscriberID: xxxxx6826 2603240807419\nPatientAcct: 558175576\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #46
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080741912000000000000\n3027300961PEOB04/15/2026000733354969\nNIZAM SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NIZAM ENDALE 04/15/2026\n03/24/2026\nSubscriberID: xxxxx6826 2603240807419\nPatientAcct: 558175576\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELEC'
+
+============================================================
+BLOCK #47
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080747612000000000000\n3027311629PEOB04/15/2026000733358365\nNISHA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NISHA XIONG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5843 2603240807476\nPatientAcct: 549231910\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #48
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080747612000000000000\n3027311629PEOB04/15/2026000733358365\nNISHA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NISHA XIONG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5843 2603240807476\nPatientAcct: 549231910\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #49
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080747612000000000000\n3027311629PEOB04/15/2026000733358365\nNISHA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NISHA XIONG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5843 2603240807476\nPatientAcct: 549231910\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #50
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080747612000000000000\n3027311629PEOB04/15/2026000733358365\nNISHA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NISHA XIONG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5843 2603240807476\nPatientAcct: 549231910\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #51
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080747612000000000000\n3027311629PEOB04/15/2026000733358365\nNISHA SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: NISHA XIONG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx5843 2603240807476\nPatientAcct: 549231910\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #52
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415061111712000000000000\n3027260550PEOB04/15/2026000733342350\nJULIANNE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: JULIANNE TRINIDAD REYES 04/15/2026\n04/15/2026\nSubscriberID: xxxxx0304 2604150611117\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,filecla'
+
+============================================================
+BLOCK #53
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415061111712000000000000\n3027260550PEOB04/15/2026000733342350\nJULIANNE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: JULIANNE TRINIDAD REYES 04/15/2026\n04/15/2026\nSubscriberID: xxxxx0304 2604150611117\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,filecla'
+
+============================================================
+BLOCK #54
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415061111712000000000000\n3027260550PEOB04/15/2026000733342350\nJULIANNE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: JULIANNE TRINIDAD REYES 04/15/2026\n04/15/2026\nSubscriberID: xxxxx0304 2604150611117\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,filecla'
+
+============================================================
+BLOCK #55
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080770512000000000000\n3027294310PEOB04/15/2026000733352933\nRYU SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: RYU YANG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx1921 2603240807705\nPatientAcct: 554805577\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTA'
+
+============================================================
+BLOCK #56
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080770512000000000000\n3027294310PEOB04/15/2026000733352933\nRYU SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: RYU YANG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx1921 2603240807705\nPatientAcct: 554805577\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTA'
+
+============================================================
+BLOCK #57
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080770512000000000000\n3027294310PEOB04/15/2026000733352933\nRYU SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: RYU YANG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx1921 2603240807705\nPatientAcct: 554805577\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTA'
+
+============================================================
+BLOCK #58
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080770512000000000000\n3027294310PEOB04/15/2026000733352933\nRYU SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: RYU YANG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx1921 2603240807705\nPatientAcct: 554805577\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTA'
+
+============================================================
+BLOCK #59
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080770512000000000000\n3027294310PEOB04/15/2026000733352933\nRYU SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: RYU YANG 04/15/2026\n03/24/2026\nSubscriberID: xxxxx1921 2603240807705\nPatientAcct: 554805577\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTA'
+
+============================================================
+BLOCK #60
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080836912000000000000\n3027306776PEOB04/15/2026000733356869\nLANCE SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: LANCE FULLER 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2480 2603240808369\nPatientAcct: 551200996\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT'
+
+============================================================
+BLOCK #61
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080836912000000000000\n3027306776PEOB04/15/2026000733356869\nLANCE SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: LANCE FULLER 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2480 2603240808369\nPatientAcct: 551200996\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT'
+
+============================================================
+BLOCK #62
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080836912000000000000\n3027306776PEOB04/15/2026000733356869\nLANCE SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: LANCE FULLER 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2480 2603240808369\nPatientAcct: 551200996\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT'
+
+============================================================
+BLOCK #63
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080836912000000000000\n3027306776PEOB04/15/2026000733356869\nLANCE SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: LANCE FULLER 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2480 2603240808369\nPatientAcct: 551200996\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT'
+
+============================================================
+BLOCK #64
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080836912000000000000\n3027306776PEOB04/15/2026000733356869\nLANCE SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: LANCE FULLER 04/15/2026\n03/24/2026\nSubscriberID: xxxxx2480 2603240808369\nPatientAcct: 551200996\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT'
+
+============================================================
+BLOCK #65
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415259951012000000000000\n3027222020PEOB04/15/2026000733330660\nOLIVIA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: OLIVIA DEAN 04/15/2026\n04/15/2026\nSubscriberID: xxxxx9513 2604152599510\nPatientAcct: 687570087\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovide'
+
+============================================================
+BLOCK #66
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415259951012000000000000\n3027222020PEOB04/15/2026000733330660\nOLIVIA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: OLIVIA DEAN 04/15/2026\n04/15/2026\nSubscriberID: xxxxx9513 2604152599510\nPatientAcct: 687570087\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovide'
+
+============================================================
+BLOCK #67
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324081034212000000000000\n3027289714PEOB04/15/2026000733351600\nZAMZAM SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ZAMZAM ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7063 2603240810342\nPatientAcct: 531675867\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #68
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324081034212000000000000\n3027289714PEOB04/15/2026000733351600\nZAMZAM SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ZAMZAM ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7063 2603240810342\nPatientAcct: 531675867\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #69
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324081034212000000000000\n3027289714PEOB04/15/2026000733351600\nZAMZAM SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ZAMZAM ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7063 2603240810342\nPatientAcct: 531675867\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #70
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324081034212000000000000\n3027289714PEOB04/15/2026000733351600\nZAMZAM SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ZAMZAM ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7063 2603240810342\nPatientAcct: 531675867\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #71
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324081034212000000000000\n3027289714PEOB04/15/2026000733351600\nZAMZAM SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ZAMZAM ALI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7063 2603240810342\nPatientAcct: 531675867\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIENT/'
+
+============================================================
+BLOCK #72
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331264205712000000000000\n3020320233PEOB04/15/2026000731357670\nGLENN SMILE ORTHODONTICS\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: GLENN SHAVISS 04/15/2026\n03/30/2026\nSubscriberID: xxxxx2881 2603312642057\nPatientAcct: 683207683\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsan'
+
+============================================================
+BLOCK #73
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415250304912000000000000\n3026899545PEOB04/15/2026000733233466\nTAMARA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: TAMARA DECKER 04/15/2026\n04/14/2026\nSubscriberID: xxxxx0791 2604152503049\nPatientAcct: 687313810\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovi'
+
+============================================================
+BLOCK #74
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260415250304912000000000000\n3026899545PEOB04/15/2026000733233466\nTAMARA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: TAMARA DECKER 04/15/2026\n04/14/2026\nSubscriberID: xxxxx0791 2604152503049\nPatientAcct: 687313810\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovi'
+
+============================================================
+BLOCK #75
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080793212000000000000\n3027316655PEOB04/15/2026000733359927\nMOHAMEDAMIN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMEDAMIN MUHUMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7122 2603240807932\nPatientAcct: 549213578\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MI'
+
+============================================================
+BLOCK #76
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080793212000000000000\n3027316655PEOB04/15/2026000733359927\nMOHAMEDAMIN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMEDAMIN MUHUMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7122 2603240807932\nPatientAcct: 549213578\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MI'
+
+============================================================
+BLOCK #77
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080793212000000000000\n3027316655PEOB04/15/2026000733359927\nMOHAMEDAMIN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMEDAMIN MUHUMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7122 2603240807932\nPatientAcct: 549213578\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MI'
+
+============================================================
+BLOCK #78
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080793212000000000000\n3027316655PEOB04/15/2026000733359927\nMOHAMEDAMIN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMEDAMIN MUHUMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7122 2603240807932\nPatientAcct: 549213578\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MI'
+
+============================================================
+BLOCK #79
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080793212000000000000\n3027316655PEOB04/15/2026000733359927\nMOHAMEDAMIN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: MOHAMEDAMIN MUHUMED 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7122 2603240807932\nPatientAcct: 549213578\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MI'
+
+============================================================
+BLOCK #80
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080993612000000000000\n3027293281PEOB04/15/2026000733352642\nAFNAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AFNAN HUSSEIN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4723 2603240809936\nPatientAcct: 544873495\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #81
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080993612000000000000\n3027293281PEOB04/15/2026000733352642\nAFNAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AFNAN HUSSEIN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4723 2603240809936\nPatientAcct: 544873495\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #82
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080993612000000000000\n3027293281PEOB04/15/2026000733352642\nAFNAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AFNAN HUSSEIN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4723 2603240809936\nPatientAcct: 544873495\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #83
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080993612000000000000\n3027293281PEOB04/15/2026000733352642\nAFNAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AFNAN HUSSEIN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4723 2603240809936\nPatientAcct: 544873495\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #84
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080993612000000000000\n3027293281PEOB04/15/2026000733352642\nAFNAN SMILE ORTHODONTICS\nxx/xx/xxxx 12245 / MN (NPI: 1588863203)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: AFNAN HUSSEIN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx4723 2603240809936\nPatientAcct: 544873495\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIEN'
+
+============================================================
+BLOCK #85
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080731312000000000000\n3027298239PEOB04/15/2026000733354140\nELLA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ELLA TAYLOR 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3220 2603240807313\nPatientAcct: 559975915\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT D'
+
+============================================================
+BLOCK #86
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080731312000000000000\n3027298239PEOB04/15/2026000733354140\nELLA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ELLA TAYLOR 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3220 2603240807313\nPatientAcct: 559975915\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT D'
+
+============================================================
+BLOCK #87
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080731312000000000000\n3027298239PEOB04/15/2026000733354140\nELLA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ELLA TAYLOR 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3220 2603240807313\nPatientAcct: 559975915\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT D'
+
+============================================================
+BLOCK #88
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080731312000000000000\n3027298239PEOB04/15/2026000733354140\nELLA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ELLA TAYLOR 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3220 2603240807313\nPatientAcct: 559975915\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT D'
+
+============================================================
+BLOCK #89
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080731312000000000000\n3027298239PEOB04/15/2026000733354140\nELLA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ELLA TAYLOR 04/15/2026\n03/24/2026\nSubscriberID: xxxxx3220 2603240807313\nPatientAcct: 559975915\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT D'
+
+============================================================
+BLOCK #90
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080856412000000000000\n3027297681PEOB04/15/2026000733353966\nFOWSIYA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: FOWSIYA ABDULAAHI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx9404 2603240808564\nPatientAcct: 548539066\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOT'
+
+============================================================
+BLOCK #91
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080856412000000000000\n3027297681PEOB04/15/2026000733353966\nFOWSIYA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: FOWSIYA ABDULAAHI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx9404 2603240808564\nPatientAcct: 548539066\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOT'
+
+============================================================
+BLOCK #92
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080856412000000000000\n3027297681PEOB04/15/2026000733353966\nFOWSIYA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: FOWSIYA ABDULAAHI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx9404 2603240808564\nPatientAcct: 548539066\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOT'
+
+============================================================
+BLOCK #93
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080856412000000000000\n3027297681PEOB04/15/2026000733353966\nFOWSIYA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: FOWSIYA ABDULAAHI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx9404 2603240808564\nPatientAcct: 548539066\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOT'
+
+============================================================
+BLOCK #94
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080856412000000000000\n3027297681PEOB04/15/2026000733353966\nFOWSIYA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: FOWSIYA ABDULAAHI 04/15/2026\n03/24/2026\nSubscriberID: xxxxx9404 2603240808564\nPatientAcct: 548539066\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOT'
+
+============================================================
+BLOCK #95
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080894512000000000000\n3027299774PEOB04/15/2026000733354606\nANASTASIA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ANASTASIA DOTHE CHAVEZ 04/15/2026\n03/24/2026\nSubscriberID: xxxxx8852 2603240808945\nPatientAcct: 539082704\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: M'
+
+============================================================
+BLOCK #96
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080894512000000000000\n3027299774PEOB04/15/2026000733354606\nANASTASIA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ANASTASIA DOTHE CHAVEZ 04/15/2026\n03/24/2026\nSubscriberID: xxxxx8852 2603240808945\nPatientAcct: 539082704\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: M'
+
+============================================================
+BLOCK #97
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080894512000000000000\n3027299774PEOB04/15/2026000733354606\nANASTASIA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ANASTASIA DOTHE CHAVEZ 04/15/2026\n03/24/2026\nSubscriberID: xxxxx8852 2603240808945\nPatientAcct: 539082704\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: M'
+
+============================================================
+BLOCK #98
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080894512000000000000\n3027299774PEOB04/15/2026000733354606\nANASTASIA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ANASTASIA DOTHE CHAVEZ 04/15/2026\n03/24/2026\nSubscriberID: xxxxx8852 2603240808945\nPatientAcct: 539082704\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: M'
+
+============================================================
+BLOCK #99
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080894512000000000000\n3027299774PEOB04/15/2026000733354606\nANASTASIA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: ANASTASIA DOTHE CHAVEZ 04/15/2026\n03/24/2026\nSubscriberID: xxxxx8852 2603240808945\nPatientAcct: 539082704\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: M'
+
+============================================================
+BLOCK #100
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080889912000000000000\n3027299141PEOB04/15/2026000733354413\nEMALY SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 11366 / MN (NPI: 1396817227)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: EMALY POMERLEAU 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0055 2603240808899\nPatientAcct: 547309163\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SE'
+
+============================================================
+BLOCK #101
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080889912000000000000\n3027299141PEOB04/15/2026000733354413\nEMALY SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 11366 / MN (NPI: 1396817227)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: EMALY POMERLEAU 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0055 2603240808899\nPatientAcct: 547309163\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SE'
+
+============================================================
+BLOCK #102
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080889912000000000000\n3027299141PEOB04/15/2026000733354413\nEMALY SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 11366 / MN (NPI: 1396817227)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: EMALY POMERLEAU 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0055 2603240808899\nPatientAcct: 547309163\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SE'
+
+============================================================
+BLOCK #103
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080889912000000000000\n3027299141PEOB04/15/2026000733354413\nEMALY SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 11366 / MN (NPI: 1396817227)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: EMALY POMERLEAU 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0055 2603240808899\nPatientAcct: 547309163\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SE'
+
+============================================================
+BLOCK #104
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080889912000000000000\n3027299141PEOB04/15/2026000733354413\nEMALY SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 11366 / MN (NPI: 1396817227)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: EMALY POMERLEAU 04/15/2026\n03/24/2026\nSubscriberID: xxxxx0055 2603240808899\nPatientAcct: 547309163\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SE'
+
+============================================================
+BLOCK #105
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331264530212000000000000\n3020331406PEOB04/15/2026000731360913\nIKRAM SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: IKRAM ADAM 04/15/2026\n03/30/2026\nSubscriberID: xxxxx4909 2603312645302\nPatientAcct: 683238599\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders'
+
+============================================================
+BLOCK #106
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080742212000000000000\n3027294735PEOB04/15/2026000733353078\nYASMIN SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: YASMIN HASSAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7799 2603240807422\nPatientAcct: 562164857\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIE'
+
+============================================================
+BLOCK #107
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080742212000000000000\n3027294735PEOB04/15/2026000733353078\nYASMIN SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: YASMIN HASSAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7799 2603240807422\nPatientAcct: 562164857\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIE'
+
+============================================================
+BLOCK #108
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080742212000000000000\n3027294735PEOB04/15/2026000733353078\nYASMIN SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: YASMIN HASSAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7799 2603240807422\nPatientAcct: 562164857\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIE'
+
+============================================================
+BLOCK #109
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080742212000000000000\n3027294735PEOB04/15/2026000733353078\nYASMIN SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: YASMIN HASSAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7799 2603240807422\nPatientAcct: 562164857\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIE'
+
+============================================================
+BLOCK #110
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080742212000000000000\n3027294735PEOB04/15/2026000733353078\nYASMIN SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100516120\nSubscriber: YASMIN HASSAN 04/15/2026\n03/24/2026\nSubscriberID: xxxxx7799 2603240807422\nPatientAcct: 562164857\nPay To: C = Custodial Parent\nS = Subscriber\nP = Provider\nA = Alternate Provider\nContract Dentist\nAdjustment\nPLAN: DELTA DENTAL OF MINNESOTA PRODUCT: MINNESOTA SELECT DENTAL\nCLIE'

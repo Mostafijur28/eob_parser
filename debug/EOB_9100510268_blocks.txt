@@ -1,0 +1,175 @@
+
+============================================================
+BLOCK #1
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331274324912000000000000\n3020658194PEOB03/31/2026000731460412\nVALERIE SMILE ORTHODONTICS\nxx/xx/xxxx 11366 / MN (NPI: 1396817227)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: VALERIE KONG 03/31/2026\n03/31/2026\nSubscriberID: xxxxx8026 2603312743249\nPatientAcct: 683501241\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaims'
+
+============================================================
+BLOCK #2
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331274171912000000000000\n3020652883PEOB03/31/2026000731458876\nTROYYETTA SMILE ORTHODONTICS\nxx/xx/xxxx 11366 / MN (NPI: 1396817227)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: TROYYETTA FOX 03/31/2026\n03/31/2026\nSubscriberID: xxxxx6979 2603312741719\nPatientAcct: 683483985\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,filecla'
+
+============================================================
+BLOCK #3
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331274171912000000000000\n3020652883PEOB03/31/2026000731458876\nTROYYETTA SMILE ORTHODONTICS\nxx/xx/xxxx 11366 / MN (NPI: 1396817227)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: TROYYETTA FOX 03/31/2026\n03/31/2026\nSubscriberID: xxxxx6979 2603312741719\nPatientAcct: 683483985\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,filecla'
+
+============================================================
+BLOCK #4
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263692112000000000000\n3020302424PEOB03/31/2026000731352530\nMOHAMEDAMIN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: MOHAMEDAMIN ARAB 03/31/2026\n03/30/2026\nSubscriberID: xxxxx2097 2603312636921\nPatientAcct: 683158288\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscribe'
+
+============================================================
+BLOCK #5
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263692112000000000000\n3020302424PEOB03/31/2026000731352530\nMOHAMEDAMIN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: MOHAMEDAMIN ARAB 03/31/2026\n03/30/2026\nSubscriberID: xxxxx2097 2603312636921\nPatientAcct: 683158288\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscribe'
+
+============================================================
+BLOCK #6
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260311211397812000000000000\n3011591663PEOB03/31/2026000728794773\nDAVID SMILE ORTHODONTICS\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: DAVID KELLER 03/31/2026\n03/10/2026\nSubscriberID: xxxxx9367 2603112113978\nPatientAcct: 677816565\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsan'
+
+============================================================
+BLOCK #7
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331264276712000000000000\n3020322579PEOB03/31/2026000731358379\nYAHYA SMILE ORTHODONTICS\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: YAHYA YASEEN 03/31/2026\n03/30/2026\nSubscriberID: xxxxx6218 2603312642767\nPatientAcct: 683212999\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsand'
+
+============================================================
+BLOCK #8
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080646112000000000000\n3020298154PEOB03/31/2026000731351231\nJOSIREE SMILE ORTHODONTICS\nxx/xx/xxxx 15184 / MN (NPI: 1942077995)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: JOSIREE BELLO RODRIGUEZ 03/31/2026\n03/24/2026\nSubscriberID: xxxxx5948 2603240806461\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpre-treat'
+
+============================================================
+BLOCK #9
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080646112000000000000\n3020298154PEOB03/31/2026000731351231\nJOSIREE SMILE ORTHODONTICS\nxx/xx/xxxx 15184 / MN (NPI: 1942077995)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: JOSIREE BELLO RODRIGUEZ 03/31/2026\n03/24/2026\nSubscriberID: xxxxx5948 2603240806461\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpre-treat'
+
+============================================================
+BLOCK #10
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260324080646112000000000000\n3020298154PEOB03/31/2026000731351231\nJOSIREE SMILE ORTHODONTICS\nxx/xx/xxxx 15184 / MN (NPI: 1942077995)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: JOSIREE BELLO RODRIGUEZ 03/31/2026\n03/24/2026\nSubscriberID: xxxxx5948 2603240806461\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpre-treat'
+
+============================================================
+BLOCK #11
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263854312000000000000\n3020308089PEOB03/31/2026000731354166\nKARLIE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: KARLIE PLOOG 03/31/2026\n03/30/2026\nSubscriberID: xxxxx9087 2603312638543\nPatientAcct: 683169834\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovide'
+
+============================================================
+BLOCK #12
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263854312000000000000\n3020308089PEOB03/31/2026000731354166\nKARLIE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: KARLIE PLOOG 03/31/2026\n03/30/2026\nSubscriberID: xxxxx9087 2603312638543\nPatientAcct: 683169834\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovide'
+
+============================================================
+BLOCK #13
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263737312000000000000\n3020303953PEOB03/31/2026000731352979\nJOSEPH MACKE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: JOSEPH MACKE BEHNKE 03/31/2026\n03/30/2026\nSubscriberID: xxxxx2533 2603312637373\nPatientAcct: 683166012\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subsc'
+
+============================================================
+BLOCK #14
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263737312000000000000\n3020303953PEOB03/31/2026000731352979\nJOSEPH MACKE SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: JOSEPH MACKE BEHNKE 03/31/2026\n03/30/2026\nSubscriberID: xxxxx2533 2603312637373\nPatientAcct: 683166012\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subsc'
+
+============================================================
+BLOCK #15
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331075273212000000000000\n3020690627PEOB03/31/2026000731469998\nAMANDA SMILE ORTHO\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: AMANDA LOR 03/31/2026\n03/18/2026\nSubscriberID: xxxxx7019 2603310752732\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpre-treatmentestimates,andsign'
+
+============================================================
+BLOCK #16
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331075273212000000000000\n3020690627PEOB03/31/2026000731469998\nAMANDA SMILE ORTHO\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: AMANDA LOR 03/31/2026\n03/18/2026\nSubscriberID: xxxxx7019 2603310752732\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpre-treatmentestimates,andsign'
+
+============================================================
+BLOCK #17
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331075273212000000000000\n3020690627PEOB03/31/2026000731469998\nAMANDA SMILE ORTHO\nxx/xx/xxxx 11236 / MN (NPI: 1780690982)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: AMANDA LOR 03/31/2026\n03/18/2026\nSubscriberID: xxxxx7019 2603310752732\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpre-treatmentestimates,andsign'
+
+============================================================
+BLOCK #18
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263697412000000000000\n3020302679PEOB03/31/2026000731352571\nDEMARCUS SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: DEMARCUS HOLLINS 03/31/2026\n03/30/2026\nSubscriberID: xxxxx4030 2603312636974\nPatientAcct: 683158794\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\np'
+
+============================================================
+BLOCK #19
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331274383412000000000000\n3020660223PEOB03/31/2026000731460998\nAWALE SMILE ORTHODONTICS\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: AWALE NOUR 03/31/2026\n03/31/2026\nSubscriberID: xxxxx0274 2603312743834\nPatientAcct: 683506990\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpr'
+
+============================================================
+BLOCK #20
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331274383412000000000000\n3020660223PEOB03/31/2026000731460998\nAWALE SMILE ORTHODONTICS\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: AWALE NOUR 03/31/2026\n03/31/2026\nSubscriberID: xxxxx0274 2603312743834\nPatientAcct: 683506990\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpr'
+
+============================================================
+BLOCK #21
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331264408312000000000000\n3020327105PEOB03/31/2026000731359688\nYADIEL SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: YADIEL MARTINEZ RODRIGUE 03/31/2026\n03/30/2026\nSubscriberID: xxxxx6155 2603312644083\nPatientAcct: 683230017\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscr'
+
+============================================================
+BLOCK #22
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331264408312000000000000\n3020327105PEOB03/31/2026000731359688\nYADIEL SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: YADIEL MARTINEZ RODRIGUE 03/31/2026\n03/30/2026\nSubscriberID: xxxxx6155 2603312644083\nPatientAcct: 683230017\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscr'
+
+============================================================
+BLOCK #23
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260311211611812000000000000\n3011599162PEOB03/31/2026000728796914\nHOPEQRISSY SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: HOPEQRISSY GITURA 03/31/2026\n03/10/2026\nSubscriberID: xxxxx7568 2603112116118\nPatientAcct: 677849664\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscribe'
+
+============================================================
+BLOCK #24
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260311211645212000000000000\n3011600221PEOB03/31/2026000728797247\nJA VARIYON SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: JA VARIYON MOREHEAD 03/31/2026\n03/10/2026\nSubscriberID: xxxxx2561 2603112116452\nPatientAcct: 677852262\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscri'
+
+============================================================
+BLOCK #25
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331264384512000000000000\n3020326284PEOB03/31/2026000731359476\nALANI SMILE ORTHODONTICS\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: ALANI CARR 03/31/2026\n03/30/2026\nSubscriberID: xxxxx0113 2603312643845\nPatientAcct: 683225255\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpr'
+
+============================================================
+BLOCK #26
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331264384512000000000000\n3020326284PEOB03/31/2026000731359476\nALANI SMILE ORTHODONTICS\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: ALANI CARR 03/31/2026\n03/30/2026\nSubscriberID: xxxxx0113 2603312643845\nPatientAcct: 683225255\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsandpr'
+
+============================================================
+BLOCK #27
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331274262912000000000000\n3020655902PEOB03/31/2026000731459791\nJULIAN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: JULIAN BARRAZA-ARMENTA 03/31/2026\n03/31/2026\nSubscriberID: xxxxx0683 2603312742629\nPatientAcct: 683496208\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscri'
+
+============================================================
+BLOCK #28
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331274262912000000000000\n3020655902PEOB03/31/2026000731459791\nJULIAN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 13789 / MN (NPI: 1700326857)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: JULIAN BARRAZA-ARMENTA 03/31/2026\n03/31/2026\nSubscriberID: xxxxx0683 2603312742629\nPatientAcct: 683496208\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscri'
+
+============================================================
+BLOCK #29
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331264540512000000000000\n3020331836PEOB03/31/2026000731361014\nSAFIA SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: SAFIA SULUB 03/31/2026\n03/30/2026\nSubscriberID: xxxxx7769 2603312645405\nPatientAcct: 683240030\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders'
+
+============================================================
+BLOCK #30
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263726512000000000000\n3020303703PEOB03/31/2026000731352870\nKADAR SMILE ORTHODONTICS\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: KADAR HUSSEIN 03/31/2026\n03/30/2026\nSubscriberID: xxxxx5469 2603312637265\nPatientAcct: 683163026\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsan'
+
+============================================================
+BLOCK #31
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263726512000000000000\n3020303703PEOB03/31/2026000731352870\nKADAR SMILE ORTHODONTICS\nxx/xx/xxxx S219 / MN (NPI: 1386399673)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: KADAR HUSSEIN 03/31/2026\n03/30/2026\nSubscriberID: xxxxx5469 2603312637265\nPatientAcct: 683163026\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nproviders,fileclaimsan'
+
+============================================================
+BLOCK #32
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331274155812000000000000\n3020652355PEOB03/31/2026000731458715\nREMINGTON SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: REMINGTON STONE 03/31/2026\n03/31/2026\nSubscriberID: xxxxx7441 2603312741558\nPatientAcct: 683480290\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\np'
+
+============================================================
+BLOCK #33
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263914712000000000000\n3020310030PEOB03/31/2026000731354753\nWYLAN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: WYLAN IVERSON 03/31/2026\n03/30/2026\nSubscriberID: xxxxx5890 2603312639147\nPatientAcct: 683181859\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovide'
+
+============================================================
+BLOCK #34
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331263914712000000000000\n3020310030PEOB03/31/2026000731354753\nWYLAN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: WYLAN IVERSON 03/31/2026\n03/30/2026\nSubscriberID: xxxxx5890 2603312639147\nPatientAcct: 683181859\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovide'
+
+============================================================
+BLOCK #35
+============================================================
+' Business/Dentist:\nDate of Birth: License No.:\nRelationship:\nIssue Date:\nReceipt Date:\nClaim No.:\nArea/Tooth Date of Procedure Submitted Maximum Allowed Deductible / Patient Patient Pay\nCode/Surface Service Code Amount Approved Fee Amount Co-Pay / Office Visits Co-Pay % Payment Payment To\nTotal\nD e n t i s t C o p y\nEOB_DDS 09-25-2019\n00000000000000260331264407412000000000000\n3020327319PEOB03/31/2026000731359678\nDEGSAN SMILE ORTHODONTICS STILLWATER LLC\nxx/xx/xxxx 9972 / MN (NPI: 1649303181)\nSUBSCRIBER CheckNo.: 9100510268\nSubscriber: DEGSAN MIGANEH 03/31/2026\n03/30/2026\nSubscriberID: xxxxx7589 2603312644074\nPatientAcct: 683229663\nPay To: C = Custodial Parent\nOurDentalOfficeToolkitofferstheabilitytosearchcomprehensiveclaimshistory,managetransactionsformultipleclinicsand S = Subscriber\nprovi'
